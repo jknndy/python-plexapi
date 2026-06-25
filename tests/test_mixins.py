@@ -268,7 +268,7 @@ def _test_mixins_edit_image(obj, attr):
     if default_image:
         set_img_method(default_image)
 
-    # Test upload image from file-like ojbect
+    # Test upload image from file-like object
     with open(utils.STUB_IMAGE_PATH, "rb") as f:
         upload_img_method(filepath=f)
         images = get_img_method()

@@ -957,7 +957,7 @@ class Playable:
                 filename = part.file
 
             if kwargs:
-                # So this seems to be a a lot slower but allows transcode.
+                # So this seems to be a lot slower but allows transcode.
                 kwargs['mediaIndex'] = self.media.index(part._parent())
                 kwargs['partIndex'] = part._parent().parts.index(part)
                 download_url = self.getStreamURL(**kwargs)
@@ -1195,7 +1195,7 @@ class MediaContainer(
             __iterable.size if __iterable.size is not None else len(__iterable)
         )
 
-        # the offset is the minimum of the two, prefering older values
+        # the offset is the minimum of the two, preferring older values
         if self.offset is not None and __iterable.offset is not None:
             self.offset = min(self.offset, __iterable.offset)
         else:

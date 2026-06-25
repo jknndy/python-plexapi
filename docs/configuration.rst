@@ -24,7 +24,7 @@ are optional. An example config.ini file may look like the following with all po
 
     [header]
     identifier = 0x485b314307f3L
-    platorm = Linux
+    platform = Linux
     platform_version = 4.4.0-62-generic
     product = PlexAPI
     version = 3.0.0

@@ -939,7 +939,7 @@ class Guid(PlexObject):
 
         Attributes:
             TAG (str): 'Guid'
-            id (id): The guid for external metadata sources (e.g. IMDB, TMDB, TVDB, MBID).
+            id (str): The guid for external metadata sources (e.g. IMDB, TMDB, TVDB, MBID).
     """
     TAG = 'Guid'
 

@@ -203,11 +203,11 @@ For skipping the docker and reuse a existing server use
 
 .. code-block:: bash
 
-    python plex-bootstraptest.py --no-docker --username USERNAME --password PASSWORD --server-name NAME-OF-YOUR-SEVER
+    python plex-bootstraptest.py --no-docker --username USERNAME --password PASSWORD --server-name NAME-OF-YOUR-SERVER
 
 Also in order to run most of the tests you have to provide some environment variables:
 
-* `PLEXAPI_AUTH_SERVER_BASEURL` containing an URL to your Plex instance, e.g. `http://127.0.0.1:32400` (without trailing
+* `PLEXAPI_AUTH_SERVER_BASEURL` containing a URL to your Plex instance, e.g. `http://127.0.0.1:32400` (without trailing
   slash)
 * `PLEXAPI_AUTH_MYPLEX_USERNAME` and `PLEXAPI_AUTH_MYPLEX_PASSWORD` with your MyPlex username and password accordingly
 

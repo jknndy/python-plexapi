@@ -588,7 +588,7 @@ class MyPlexAccount(PlexObject):
         return self.query(url, self._session.put)
 
     def cancelInvite(self, user):
-        """ Cancel a pending firend invite for the specified user.
+        """ Cancel a pending friend invite for the specified user.
 
             Parameters:
                 user (:class:`~plexapi.myplex.MyPlexInvite` or str): :class:`~plexapi.myplex.MyPlexInvite`,
@@ -1576,7 +1576,7 @@ class ResourceConnection(PlexObject):
             port (int): The connection port
             protocol (str): HTTP or HTTPS
             relay (bool): True if the address uses the Plex Relay
-            uri (str): Full connetion URL
+            uri (str): Full connection URL
     """
     TAG = 'connection'
 
@@ -2459,13 +2459,13 @@ def _connect(cls, url, token, session, timeout, results, i, job_is_done_event=No
             cls: the class which is responsible for establishing connection, basically it's
                  :class:`~plexapi.client.PlexClient` or :class:`~plexapi.server.PlexServer`
             url (str): url which should be passed as `baseurl` argument to cls.__init__()
-            session (requests.Session): session which sould be passed as `session` argument to cls.__init()
+            session (requests.Session): session which should be passed as `session` argument to cls.__init()
             token (str): authentication token which should be passed as `baseurl` argument to cls.__init__()
-            timeout (int): timeout which should be passed as `baseurl` argument to cls.__init__()
+            timeout (int): timeout which should be passed as `baseurl` argument to cls.__init__() 
             results (list): pre-filled list for results
             i (int): index of current job, should be less than len(results)
             job_is_done_event (:class:`~threading.Event`): is X_PLEX_ENABLE_FAST_CONNECT is True then the
-                  event would be set as soon the connection is established
+                  event would be set as soon as the connection is established
     """
     starttime = time.time()
     try:
@@ -2578,7 +2578,7 @@ class UserState(PlexObject):
 
 
 class GeoLocation(PlexObject):
-    """ Represents a signle IP address geolocation
+    """ Represents a single IP address geolocation
 
         Attributes:
             TAG (str): location

@@ -208,7 +208,7 @@ def lowerFirst(s):
 def rget(obj, attrstr, default=None, delim='.'):  # pragma: no cover
     """ Returns the value at the specified attrstr location within a nested tree of
         dicts, lists, tuples, functions, classes, etc. The lookup is done recursively
-        for each key in attrstr (split by by the delimiter) This function is heavily
+        for each key in attrstr (split by the delimiter) This function is heavily
         influenced by the lookups used in Django templates.
 
         Parameters:
@@ -565,7 +565,7 @@ def download(url, token, filename=None, savepath=None, session=None, chunksize=4
 
 def getMyPlexAccount(opts=None):  # pragma: no cover
     """ Helper function tries to get a MyPlex Account instance by checking
-        the the following locations for a username and password. This is
+        the following locations for a username and password. This is
         useful to create user-friendly command line tools.
         1. command-line options (opts).
         2. environment variables and config.ini

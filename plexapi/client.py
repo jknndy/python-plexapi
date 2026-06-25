@@ -41,7 +41,7 @@ class PlexClient(PlexObject):
             platform (str): Unknown
             platformVersion (str): Description
             product (str): Client Product (Plex for iOS, etc).
-            protocol (str): Always seems ot be 'plex'.
+            protocol (str): Always seems to be 'plex'.
             protocolCapabilities (list<str>): List of client capabilities (navigation, playback,
                 timeline, mirror, playqueues).
             protocolVersion (str): Protocol version (1, future proofing?)

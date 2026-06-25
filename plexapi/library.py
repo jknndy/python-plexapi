@@ -419,7 +419,7 @@ class LibrarySection(PlexObject):
         Attributes:
             agent (str): The metadata agent used for the library section (com.plexapp.agents.imdb, etc).
             allowSync (bool): True if you allow syncing content from the library section.
-            art (str): Background artwork used to respresent the library section.
+            art (str): Background artwork used to represent the library section.
             composite (str): Composite image used to represent the library section.
             createdAt (datetime): Datetime the library section was created.
             filters (bool): True if filters are available for the library section.
@@ -3124,7 +3124,7 @@ class ManagedHub(PlexObject):
         return self.updateVisibility(home=True)
 
     def demoteHome(self):
-        """ Hide the manged hub on your Home Page. """
+        """ Hide the managed hub on your Home Page. """
         return self.updateVisibility(home=False)
 
     def promoteShared(self):
